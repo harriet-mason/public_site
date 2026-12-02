@@ -13,12 +13,15 @@ about:
     - text: "{{< fa brands bluesky >}} Bluesky"
       href: https://bsky.app/profile/harriet-mason.com
     - text: "{{< fa envelope >}} Email"
-      href: "mailto:harriet.mason1@monash.edu"
+      href: "mailto:harriet.mason@uq.edu.au"
 ---
 
-I'm Harriet, a postdoctoral researcher at the University of Queensland.
-I did my PhD at Monash University, where I was supervised by [Di Cook](https://www.dicook.org/), [Sarah Goodwin](https://research.monash.edu/en/persons/sarah-goodwin/), and [Susan Vanderplas](https://statistics.unl.edu/person/susan-vanderplas/) and was part of the [NUMBATs](https://numbat.space/) research group. My main research interests are in statistical graphics, statistics philosophy, and computational statistics. 
+I'm Harriet, a postdoctoral researcher in at the University of Queensland working with [Eve McDonald-Madden](https://about.uq.edu.au/experts/1623) and [Maxime Cordeil](https://sites.google.com/view/cordeil/) on the visualisation of land use trade off. 
 
-This is public website that I use to share some of my work (and opinions). If you want to hear *me* complain about my software, you are in the right place. If you are looking for my [Github](https://github.com/harriet-mason) so that you can complain to me about my software, you are in the wrong place. 
+I previously did my PhD in uncertainty visualisation at Monash University, where I was supervised by [Di Cook](https://www.dicook.org/), [Sarah Goodwin](https://research.monash.edu/en/persons/sarah-goodwin/), and [Susan Vanderplas](https://statistics.unl.edu/person/susan-vanderplas/), where I was part of the [NUMBATs](https://numbat.space/) research group. 
+
+My main research interests are in statistical graphics, statistics philosophy, and computational statistics. 
+
+This is public website that I use to share some of my work (and opinions). If you want to hear *me* complain about my software, you are in the right place. If want to complain to me about my software, you are in the wrong place, and should go to my [Github](https://github.com/harriet-mason).
 
 
