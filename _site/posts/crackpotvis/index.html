@@ -2,7 +2,7 @@
 <html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
 
 <meta charset="utf-8">
-<meta name="generator" content="quarto-1.10.18">
+<meta name="generator" content="quarto-1.11.9">
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
@@ -40,14 +40,15 @@ ul.task-list li input[type="checkbox"] {
 <meta name="quarto:offset" content="../../">
 <script src="../../site_libs/quarto-html/quarto.js" type="module"></script>
 <script src="../../site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="../../site_libs/quarto-html/scrollable-regions/scrollable-regions.js" type="module"></script>
 <script src="../../site_libs/quarto-html/popper.min.js"></script>
 <script src="../../site_libs/quarto-html/tippy.umd.min.js"></script>
 <script src="../../site_libs/quarto-html/anchor.min.js"></script>
 <link href="../../site_libs/quarto-html/tippy.css" rel="stylesheet">
-<link href="../../site_libs/quarto-html/quarto-syntax-highlighting-64a204ab8560d761af7679ceaba22944.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<link href="../../site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="../../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../../site_libs/bootstrap/bootstrap-327995bd3c3b57a6ca81d2b618a426c0.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="../../site_libs/bootstrap/bootstrap-2995848f1a038c22011508b0cedb9ad5.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -108,19 +109,18 @@ window.Quarto = {
 
 </head>
 
-<body class="nav-fixed fullcontent quarto-light">
+<body class="nav-fixed fullcontent quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">Skip to main content</a>
 
 <div id="quarto-search-results"></div>
   <header id="quarto-header" class="headroom fixed-top">
-    <nav class="navbar navbar-expand-lg " data-bs-theme="dark">
+    <nav class="navbar navbar-expand-lg " data-bs-theme="dark" aria-label="Site">
       <div class="navbar-container container-fluid">
       <div class="navbar-brand-container mx-auto">
     <a class="navbar-brand" href="../../index.html">
     <span class="navbar-title">Harriet Mason</span>
     </a>
   </div>
-            <div id="quarto-search" class="" title="Search"></div>
-          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" role="menu" aria-expanded="false" aria-label="Toggle navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" aria-expanded="false" aria-label="Toggle navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
   <span class="navbar-toggler-icon"></span>
 </button>
           <div class="collapse navbar-collapse" id="navbarCollapse">
@@ -141,6 +141,7 @@ window.Quarto = {
           </div> <!-- /navcollapse -->
             <div class="quarto-navbar-tools">
 </div>
+            <div id="quarto-search" class="" title="Search"></div>
       </div> <!-- /container-fluid -->
     </nav>
 </header>
@@ -150,7 +151,7 @@ window.Quarto = {
 <!-- margin-sidebar -->
     
 <!-- main -->
-<main class="content" id="quarto-document-content">
+<main class="content" id="quarto-document-content" tabindex="-1">
 
 <header id="title-block-header" class="quarto-title-block default">
 <div class="quarto-title">
@@ -183,7 +184,7 @@ window.Quarto = {
 </header>
 
 
-<p>I know the title is provocative, but hear me out; I say this as someone who has dabbled in a bit of crackpottery myself. Usually I keep my unpopular opinions to myself, but I feel this one might actually offer value. Mostly because I have, once again, read an opinion piece by a senior VIS researcher who is crashing out about the lack of a formal theory in VIS and complaining about the fact that everyone is just kind of doing stuff. For examples of what I am talking about, see <a href="https://arxiv.org/abs/2109.12975">this paper</a>, <a href="https://www.mjskay.com/papers/against-vis-tasks-abstract-2026.pdf">this paper</a>, and <a href="https://pr.ieeevis.org/year/2025/info/invited-speakers/keynote-speaker?utm_source=chatgpt.com">literally last year’s keynote for IEEE VIS</a>.</p>
+<p>I know the title is provocative, but hear me out; I say this as someone who has dabbled in a bit of crackpottery myself. Usually I keep my unpopular opinions to myself, but I feel this one might actually offer value. Mostly because I have, once again, read an opinion piece by a senior VIS researcher who is crashing out about the lack of a formal theory in VIS and complaining about the fact that everyone is just kind of doing stuff. For examples of what I am talking about, see <a href="https://arxiv.org/abs/2208.11810">this paper</a>, <a href="https://arxiv.org/abs/2008.11250">this paper</a> <a href="#fn1" class="footnote-ref" id="fnref1" role="doc-noteref"><sup>1</sup></a>, <a href="https://www.mjskay.com/papers/against-vis-tasks-abstract-2026.pdf">this paper</a>, and <a href="https://pr.ieeevis.org/year/2025/info/invited-speakers/keynote-speaker?utm_source=chatgpt.com">literally last year’s keynote for IEEE VIS</a>.</p>
 <p>I want to hedge this by saying that my main areas are visual inference, uncertainty visualisation, visualisation information theory, and statistics. I understand this is a small piece of the VIS area (although that in and of itself is part of the problem). So, if you are reading this, and you are thinking “well this doesn’t happen in MY VIS area” then I’m happy for you. There are many VIS fields with consistent epistemic principles, and if that applies to your field, you may go on your merry way.</p>
 <section id="i-promise-i-am-not-a-hater" class="level2">
 <h2 class="anchored" data-anchor-id="i-promise-i-am-not-a-hater">I promise I am not a hater</h2>
@@ -274,14 +275,16 @@ One author stared at me, didn’t answer my question, looked at my name badge, a
 <figcaption>Math doesn’t deserve this disrespect</figcaption>
 </figure>
 </div>
-<p>This aversion to formalism leads to what I would call a “statistics slop” issue in VIS. These are papers that have statistical arguments that have the <em>sheen</em> of statistics, but the statistical reasoning is often built on confusing or questionable assumptions, and/or disconnected from standard statistical theory. All the calculations in these papers are often correct, with a logical flow, and they look just like what we would see in a statistics textbook, so on face value, there is no problem. However these papers often fail what I would call the “statistics sniff test”. They are, what some academics might call, “not even wrong”.</p>
-<p>Before I give some examples of what I am talking about, I want to make it clear that the <em>authors of these papers are not to blame for this</em>. As a matter of fact, to make this point clear, I want you to read the explanation as to why these papers have incorrect statistical logic and see if you, as a VIS researcher, would have clocked it. These are going to focus on uncertainty visualisation (that is my specific area of expertise and also where statistical reasoning is most relevant) but I have noticed similar issues in papers outside this specific literature. With that being said, here are some examples of the issues I’m talking about:</p>
+<p>This aversion to formalism leads to what I would call a “statistics slop” issue in VIS. These are papers that have statistical arguments that have the <em>sheen</em> of statistics, but the statistical reasoning is often built on confusing or questionable assumptions, and/or disconnected from each other, as well as standard statistical theory. The problem does not come from the individual papers themselves (they are often internally logically consistent) but rather in the broader context of visualisation and statistics, they make little sense. All the calculations in these papers are often correct, with a logical flow, and they look just like what we would see in a statistics textbook, so on face value, there is no problem. The problem is that may of these papers fail what I would call the “statistics sniff test”, where the theory has been so divorced from it’s context, it is hard to make sense of what is going on, or what the authors are trying to do. Despite this, they are not all bad. They usually have interesting ideas, and often, at a minimum, they invite you to look at a problem differently, but lack enough rigor for me to be able to do anything with the results.</p>
+<p>Before I give some examples of what I am talking about, I want to make it clear that the <em>authors of these papers are not to blame for this</em>. My point is to highlight the <em>field level problem</em>. These papers are not examples of particularly bad papers, as a matter of fact, being able to critique them at all is a good thing (it means there is enough of a mathematical argument that I can poke holes in it). As a matter of fact, to make this point clear, I want you to read the explanation as to why these papers have incorrect statistical logic and see if you, as a VIS researcher, would have clocked it. These are going to focus on uncertainty visualisation (that is my specific area of expertise and also where statistical reasoning is most relevant) but I have noticed similar issues in papers outside this specific literature. With that being said, here are some examples of the issues I’m talking about:</p>
 <ul>
 <li><p>The <a href="https://ieeexplore.ieee.org/abstract/document/7539286?casa_token=huSInJnxmp8AAAAA:xSuEnAW-Oiqvqpj_EZz5AXpwwbf6bJDOLncUw7sZOzfivRMbn3Jqdcuv6_X35ta9qqiJaiM8uPsa">MapLineup paper</a> paper, which criticises the lineup protocol, and suggests a different method to measure JND. This paper seems to have been was entirely borne from the authors misunderstanding about the fact that a lineup protocols must has a random null plot with no structure. Actually a lineup can have any null distribution you want. I don’t understand why the authors seem to think that spatial autocorrelation in the null would require a different method. They do not provide any justification for this in the paper.</p></li>
 <li><p>This <a href="https://ieeexplore.ieee.org/document/9904433">Evaluating the Use of Uncertainty Visualisations for Imputations of Data Missing At Random in Scatterplots</a> paper, which is visualising imputed missing random values, using things like confidence intervals or density plots. The confidence intervals are calculated using using the sampling distribution associated with the mean imputation. The proper confidence intervals for the missing values would have been the prediction intervals (which would be far wider than the intervals used in this visualisation). This is because the no-imputation case, is not conditional on the imputation, so by making the confidence intervals dependent on the mean imputation, these plots have two different “ground truth” values. Other than this issue, the statistics in this paper is totally correct (at least on my pass, but I don’t know everything, lol) and since the statistical error is quite subtle, I actually think this one is one of the better ones (and it would pass review at a statistics journal). I thought the experiment was well designed otherwise, and would have been interested in the results of this paper, especially if compared to the “in the gutter” approach from the <a href="https://naniar.njtierney.com/"><code>naniar</code></a> package. <em>Note: This version incorperates parts of Abhraneel’s rebuttal, which can be found <a href="https://bsky.app/profile/abhsarma.bsky.social/post/3n27y6deh5c2e">here</a></em>.</p></li>
-<li><p>The <a href="https://dl.acm.org/doi/10.1145/3173574.3174216">value suppressing uncertainty palette paper</a> which suggests suggests a 2D palette, which blends colours together as they become more uncertainty. The problem with this, is that really isn’t a sensible way to represent a distribution as a single colour, so there isn’t a statistically sensible way to blend the colours together. You could say it should align with some sort of hypothesis test, but hypothesis tests often don’t agree. For example, if we consider three values, each of them might pass a paired t-test, so they should be the same colour, but fail an f-test, indicating that they shouldn’t be the same colour. How do you set the scale such that this works? You can’t. This issue arises from the fact that this mean/variance approach is a fundamental mischaracterisation of what a random variable is.</p></li>
+<li><p>The <a href="https://dl.acm.org/doi/10.1145/3173574.3174216">value suppressing uncertainty palette paper</a> which suggests suggests a 2D palette, which blends colours together as they become more uncertainty. In general,I actually quite like this paper. The problem with it, is that it isn’t really sensible to break a distribution down into its mean and variance components and treat them as independent variables. Additionally, reprrepresenting a distribution as a single colour in a way that is suitable for EDA is kind of hard, if not impossible (it would only work if you could somehow represent an area in colourspace as a single colour). You could say it should align with some sort of hypothesis test, but hypothesis tests often don’t agree. For example, if we consider three values, each of them might pass a paired t-test, so they should be the same colour, but fail an f-test, indicating that they shouldn’t be the same colour. How do you set the scale such that this works? You can’t.</p></li>
 <li><p>The <a href="https://link.springer.com/article/10.1186/s41235-017-0076-1">Effects of ensemble and summary displays on interpretations of geospatial uncertainty data</a>. This one is NOT a VIS paper, but it includes some VIS authors, and it is foundational work for uncertainty VIS, so I have included it here. The paper consists of several experiments that assess different approaches for visualising storm uncertainty. Experiment 1 and 2 have conflicting assumptions, which are not acknowledged by the authors, and make for a confusing read. The first experiment sets the ground truth on the assumption that the storm intensity is unrelated to the distance to the center of the distrbution, the third experiment assumes the opposite. I have read this paper three times, and I cannot see another way to interpret this study. (This has driven me insane for years, so if someone can explain what is happening here I would love to find out that I am wrong.) <em>HOWEVER</em> this paper isn’t all bad. The finding that people think an event is more probable if it lands directly on a simulated outcome is <em>very</em> interesting (and the statistical reasoning is correct).</p></li>
-<li><p>The <a href="https://ieeexplore.ieee.org/document/9905944">Fitting Bell Curves to Data Distributions Using Visualization</a> paper asks people to fit a bell curve to a boxplot, histogram, dotplot, and stripline plot. These plots have wildly different statistical information with very little justification linking them. There are also questions about when plots of different resolutions can be compared (but expecting people to understand how resolution affects bias would be beyond completely unreasonable on my part).</p></li>
+<li><p>The <a href="https://ieeexplore.ieee.org/document/9905944">Fitting Bell Curves to Data Distributions Using Visualization</a> paper asks people to fit a bell curve to a boxplot, histogram, dotplot, and stripline plot. These plots have wildly different statistical information with very little justification linking them. There are also questions about when plots of different resolutions can be compared (but expecting people to understand how resolution affects bias would be beyond completely unreasonable on my part). <a href="#fn2" class="footnote-ref" id="fnref2" role="doc-noteref"><sup>2</sup></a></p></li>
+</ul>
+<ul>
 <li><p>The <a href="https://dl.acm.org/doi/10.1145/3313831.3376454">How Visualizing Inferential Uncertainty Can Mislead Readers About Treatment Effects in Scientific Results</a> paper compares people’s sense of uncertainty when shown confidence and prediction intervals. This one is…. confusing to me to say the least. Yes, you will have smaller uncertainty bands when you have a confidence interval. Yes, most people do not know the difference between a confidence interval and a prediction interval. There isn’t a way to compare the the two intervals on an inference question that wouldn’t favour one of the plots. The paper seems to be built on the assumption that you can, or should be able to in some capacity? In this specific case, the participants were making a judgment on a new game outcome, so I think the prediction interval is the correct distribution (but the information to work this out is often hidden away in the methods or appendix of the paper). Given the statistical discrepancy, I cannot wrap my head around the purpose of the human experiment in this paper. This boils down to comparing apples to organges on the basis of which makes better orange juice, and then confirming the results with a human taste test. I also suspect this paper is why I sometimes see VIS papers present a prediction interval (when they should be showing a confidence interval) so that they don’t “underreport the uncertainty”.</p></li>
 <li><p>The <a href="https://ieeexplore.ieee.org/abstract/document/10670477">Impact of Vertical Scaling on Normal Probability Density Function Plots</a> paper scales individual density functions and checks it’s impact on the human perception. Like the imputed missing values paper, this paper isn’t particularly ergrigious, but the assumptions of the paper are so alien to me, I just had to include it. Yes, the y-axis on density curves is arbitrary. Yes, it is important to keep the area consistent for if you are comparing distributions (that is the common unit between plots). Yes I understand software allows you to independently scale distributions. The only case where I would scale two distributions differently is if one distribution was so spread out/concentrated it was unreadable, and you are not supposed to compare distributions across independently scaled plots (only within plots). You should never independently scale distributions that are on the same scale. Like the Hofman paper above, I get the impression that the core assumptions required for this paper is the sentiment that “people do statistics wrong”. While I accept that this is probably a fair motivation in the VIS literature, I am often confused as to why this is proven with a human perception study.</p></li>
 <li><p>The <a href="https://link.springer.com/article/10.3758/s13423-012-0247-5">Bar graphs depicting averages are perceptually misinterpreted: The within-the-bar bias</a> again, not a VIS paper, but a lot of VIS papers are related to this, so it is worth mentioning. Bar charts should show a sum. It doesn’t make sense to use a bar to show an average as a bar is an interval. This is even explicitly stated by the <a href="https://link.springer.com/book/10.1007/0-387-28695-0"><em>grammar of graphics</em></a>. I am not sure why we need so many human perception studies on the within bar bias and how to correct it, when you shouldn’t have used a bar in the first place.</p></li>
@@ -359,7 +362,14 @@ I will also add examples to the VIS papers I love, and statistics mistakes to sh
 
 </section>
 
-</main> <!-- /main -->
+
+<div id="quarto-appendix" class="default"><section id="footnotes" class="footnotes footnotes-end-of-document" role="doc-endnotes"><h2 class="anchored quarto-appendix-heading">Footnotes</h2>
+
+<ol>
+<li id="fn1"><p>Michael Correll suggested these other two papers as better examples of a “theory related cashout” and I would agree, so I have updated them here.<a href="#fnref1" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+<li id="fn2"><p>Michael Correll wanted to clarify that first author Eric is a trained statistician who worked for the U.S. Census, so solving these problems is not as simple as “listen to statisticians”.<a href="#fnref2" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+</ol>
+</section></div></main> <!-- /main -->
 <script id="quarto-html-after-body" type="application/javascript">
   window.document.addEventListener("DOMContentLoaded", function (event) {
     const icon = "";
@@ -438,7 +448,8 @@ I will also add examples to the VIS papers I love, and statistics mistakes to sh
           return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
       }
       // Inspect non-navigation links and adorn them if external
-     var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      window.quartoDecorateExternalLinks = function (root) {
+     var links = (root || window.document).querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
       for (var i=0; i<links.length; i++) {
         const link = links[i];
         if (!isInternal(link.href)) {
@@ -447,8 +458,69 @@ I will also add examples to the VIS papers I love, and statistics mistakes to sh
           if (link.dataset.originalHref !== undefined) {
             link.href = link.dataset.originalHref;
           }
+          if (!link.classList.contains('no-external-icon')) {
+          }
         }
       }
+      };
+      window.quartoDecorateExternalLinks(window.document);
+    // Esc closes the popup (WCAG 1.4.13) and focus leaving both trigger and
+    // popup closes it (WCAG 2.4.11); tippy handles neither for interactive popups.
+    const hideOnEscAndFocusOut = {
+      name: 'hideOnEscAndFocusOut',
+      defaultValue: true,
+      fn(instance) {
+        const dismiss = () => {
+          // A show scheduled by the trigger delay would otherwise reopen it
+          instance.clearDelayTimeouts();
+          instance.hide();
+        };
+        const onKeyDown = (event) => {
+          if (event.key !== 'Escape') {
+            return;
+          }
+          // Keep Esc from also reaching page handlers (e.g. reveal.js overview),
+          // except an open reveal.js slide menu, which Esc should close too.
+          // The menu handles keys only when its keyboard option is on.
+          const menuHandlesEsc = window.Reveal?.getPlugin?.('menu')?.isOpen() &&
+            window.Reveal.getConfig().menu?.keyboard !== false;
+          if (!menuHandlesEsc) {
+            event.stopPropagation();
+          }
+          if (instance.popper.contains(window.document.activeElement)) {
+            // Disabled while refocusing so the focus trigger does not reopen it
+            instance.disable();
+            instance.reference.focus();
+            instance.enable();
+          }
+          dismiss();
+        };
+        const onFocusOut = (event) => {
+          const target = event.relatedTarget;
+          if (target && !instance.reference.contains(target) &&
+              !instance.popper.contains(target)) {
+            dismiss();
+          }
+        };
+        // On the trigger too: a click trigger (code-annotations: select) has no
+        // blur handling. Attached for the instance's lifetime so leaving the
+        // trigger also cancels a show still pending on the trigger delay.
+        instance.reference.addEventListener('focusout', onFocusOut);
+        return {
+          onShow() {
+            window.document.addEventListener('keydown', onKeyDown, true);
+            instance.popper.addEventListener('focusout', onFocusOut);
+          },
+          onHide() {
+            window.document.removeEventListener('keydown', onKeyDown, true);
+            instance.popper.removeEventListener('focusout', onFocusOut);
+          },
+          onDestroy() {
+            instance.reference.removeEventListener('focusout', onFocusOut);
+          },
+        };
+      },
+    };
     function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
       const config = {
         allowHTML: true,
@@ -462,6 +534,7 @@ I will also add examples to the VIS papers I love, and statistics mistakes to sh
         interactiveBorder: 10,
         theme: 'quarto',
         placement: 'bottom-start',
+        plugins: [hideOnEscAndFocusOut],
       };
       if (contentFn) {
         config.content = contentFn;
@@ -624,44 +697,54 @@ I will also add examples to the VIS papers I love, and statistics mistakes to sh
           const lineIds = lines.map((line) => {
             return targetCell + "-" + line;
           })
-          let top = null;
-          let height = null;
-          let parent = null;
+          // Each band is positioned against its own containing block, which is
+          // not the offsetParent of the lines, so place it from client rects.
+          const placeBand = (band, firstEl, lastEl, codeBlock) => {
+            const container = band.offsetParent;
+            if (container === null) {
+              return;
+            }
+            const containerRect = container.getBoundingClientRect();
+            // Reveal.js scales slides with a transform, so convert client
+            // pixels back to the CSS pixels of the container.
+            const scale = containerRect.height / container.offsetHeight || 1;
+            const firstRect = firstEl.getBoundingClientRect();
+            const lastRect = lastEl.getBoundingClientRect();
+            const top = (firstRect.top - containerRect.top) / scale - container.clientTop + container.scrollTop;
+            const height = (lastRect.bottom - firstRect.top) / scale;
+            band.style.top = top - 2 + "px";
+            band.style.height = height + 4 + "px";
+            if (codeBlock) {
+              // Without the copy button wrapper, the containing block is wider
+              // than the code block, so span the code block explicitly.
+              const blockRect = codeBlock.getBoundingClientRect();
+              band.style.left = (blockRect.left - containerRect.left) / scale - container.clientLeft + container.scrollLeft + "px";
+              band.style.width = blockRect.width / scale + "px";
+            }
+          };
           if (lineIds.length > 0) {
-              //compute the position of the single el (top and bottom and make a div)
-              const el = window.document.getElementById(lineIds[0]);
-              top = el.offsetTop;
-              height = el.offsetHeight;
-              parent = el.parentElement.parentElement;
-            if (lineIds.length > 1) {
-              const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
-              const bottom = lastEl.offsetTop + lastEl.offsetHeight;
-              height = bottom - top;
+            const el = window.document.getElementById(lineIds[0]);
+            const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+            const parent = el.parentElement.parentElement;
+            // cook up a div (if necessary) and position it
+            let div = window.document.getElementById("code-annotation-line-highlight");
+            if (div === null) {
+              div = window.document.createElement("div");
+              div.setAttribute("id", "code-annotation-line-highlight");
+              div.style.position = 'absolute';
+              parent.appendChild(div);
             }
-            if (top !== null && height !== null && parent !== null) {
-              // cook up a div (if necessary) and position it 
-              let div = window.document.getElementById("code-annotation-line-highlight");
-              if (div === null) {
-                div = window.document.createElement("div");
-                div.setAttribute("id", "code-annotation-line-highlight");
-                div.style.position = 'absolute';
-                parent.appendChild(div);
-              }
-              div.style.top = top - 2 + "px";
-              div.style.height = height + 4 + "px";
-              div.style.left = 0;
-              let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
-              if (gutterDiv === null) {
-                gutterDiv = window.document.createElement("div");
-                gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
-                gutterDiv.style.position = 'absolute';
-                const codeCell = window.document.getElementById(targetCell);
-                const gutter = codeCell.querySelector('.code-annotation-gutter');
-                gutter.appendChild(gutterDiv);
-              }
-              gutterDiv.style.top = top - 2 + "px";
-              gutterDiv.style.height = height + 4 + "px";
+            placeBand(div, el, lastEl, parent.closest("div.sourceCode") || parent);
+            let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+            if (gutterDiv === null) {
+              gutterDiv = window.document.createElement("div");
+              gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+              gutterDiv.style.position = 'absolute';
+              const codeCell = window.document.getElementById(targetCell);
+              const gutter = codeCell.querySelector('.code-annotation-gutter');
+              gutter.appendChild(gutterDiv);
             }
+            placeBand(gutterDiv, el, lastEl);
             selectedAnnoteEl = annoteEl;
           }
         };
@@ -759,6 +842,9 @@ I will also add examples to the VIS papers I love, and statistics mistakes to sh
       }
     }
   });
+  </script>
+  <script type="application/javascript">
+  window.quartoScrollableRegionsLabels = {"code":"Scrollable code","output":"Scrollable output"};
   </script>
 </div> <!-- /content -->
 
